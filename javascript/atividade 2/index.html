@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Inscrição</title>
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="javascript/script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Olá, preencha seus dados para realizar sua inscrição</h1>
+    <form id="inscricaoForm">
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Nome Completo*</label>
+          <input type="text" name="nome" required>
+        </div>
+
+        <div class="form-group">
+          <label>E-mail*</label>
+          <input type="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label>Data de Nascimento*</label>
+          <input type="date" name="nascimento" required>
+        </div>
+
+        <div class="form-group">
+          <label>Celular Principal*</label>
+          <input type="tel" name="celular" required>
+        </div>
+
+        <div class="form-group">
+          <label>Telefone Residencial</label>
+          <input type="tel" name="telefone">
+        </div>
+
+        <div class="form-group">
+          <label>Gênero*</label>
+          <div class="radio-group">
+            <label><input type="radio" name="genero" value="Masculino" required> Masculino</label>
+            <label><input type="radio" name="genero" value="Feminino"> Feminino</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Possui algum cupom de desconto?</label>
+          <div class="input-button">
+            <input type="text" name="cupom" placeholder="Insira aqui">
+            <button type="button">Inserir Cupom</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Data Prova*</label>
+          <select name="dataProva" required>
+            <option value="">Selecione</option>
+            <option>01/10/2025</option>
+            <option>15/10/2025</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Horário Prova*</label>
+          <select name="horarioProva" required>
+            <option value="">Selecione</option>
+            <option>Manhã</option>
+            <option>Tarde</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Local da prova*</label>
+          <input type="text" name="local" required>
+        </div>
+
+        <div class="form-group">
+          <label>CPF*</label>
+          <input type="text" name="cpf" required>
+        </div>
+
+        <div class="form-group">
+          <label>RG*</label>
+          <input type="text" name="rg" required>
+        </div>
+
+        <div class="form-group">
+          <label>Nacionalidade*</label>
+          <input type="text" name="nacionalidade" required>
+        </div>
+
+        <div class="form-group">
+          <label>CEP*</label>
+          <input type="text" name="cep" required>
+        </div>
+
+        <div class="form-group">
+          <label>Endereço*</label>
+          <input type="text" name="endereco" required>
+        </div>
+
+        <div class="form-group">
+          <label>Nº</label>
+          <input type="text" name="numero">
+        </div>
+
+        <div class="form-group">
+          <label>Complemento</label>
+          <input type="text" name="complemento">
+        </div>
+
+        <div class="form-group">
+          <label>Bairro</label>
+          <input type="text" name="bairro">
+        </div>
+
+        <div class="form-group">
+          <label>Cidade</label>
+          <input type="text" name="cidade">
+        </div>
+
+        <div class="form-group">
+          <label>Forma de Ingresso*</label>
+          <select name="formaIngresso" required>
+            <option value="">Selecione</option>
+            <option>Enem</option>
+            <option>Prova</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Curso*</label>
+          <select name="curso" required>
+            <option value="">Selecione</option>
+            <option>Administração</option>
+            <option>Engenharia</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Habilitação*</label>
+          <select name="habilitacao" required>
+            <option value="">Selecione</option>
+            <option>Bacharelado</option>
+            <option>Licenciatura</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Turno*</label>
+          <select name="turno" required>
+            <option value="">Selecione</option>
+            <option>Matutino</option>
+            <option>Noturno</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Como deseja realizar a prova?*</label>
+          <div class="radio-group">
+            <label><input type="radio" name="modo" value="Presencial" required> Presencial</label>
+            <label><input type="radio" name="modo" value="On-line"> On-line</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Utilizar nome social?*</label>
+          <div class="radio-group">
+            <label><input type="radio" name="nomeSocial" value="Nao" required> Não</label>
+            <label><input type="radio" name="nomeSocial" value="Sim"> Sim</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Necessidades especiais?*</label>
+          <div class="radio-group">
+            <label><input type="radio" name="necessidades" value="Nao" required> Não</label>
+            <label><input type="radio" name="necessidades" value="Sim"> Sim</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="submit">
+        <button type="reset">CONCLUIR</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
